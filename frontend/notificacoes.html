@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Central de Notificações - Hospital Pro</title>
+
+   
+    <link rel="stylesheet" href="css/notificacoes.css">
+</head>
+
+<body>
+
+    <main class="notificacoes-container">
+
+        <header class="notificacoes-header">
+            <div>
+                <h1>🔔 Central de Notificações</h1>
+                <p>Acompanhe os avisos e alertas do hospital.</p>
+            </div>
+
+            <button id="marcarTodas">
+                Marcar todas como lidas
+            </button>
+        </header>
+
+        <section class="notificacoes-resumo">
+
+            <div class="resumo-card">
+                <span>Total de notificações</span>
+                <strong id="totalNotificacoes">0</strong>
+            </div>
+
+            <div class="resumo-card">
+                <span>Não lidas</span>
+                <strong id="totalNaoLidas">0</strong>
+            </div>
+
+            <div class="resumo-card">
+                <span>Lidas</span>
+                <strong id="totalLidas">0</strong>
+            </div>
+
+        </section>
+
+        <section class="notificacoes-lista">
+
+            <div class="notificacoes-filtros">
+
+                <button class="filtro ativo" data-filtro="todas">
+                    Todas
+                </button>
+
+                <button class="filtro" data-filtro="nao-lidas">
+                    Não lidas
+                </button>
+
+                <button class="filtro" data-filtro="lidas">
+                    Lidas
+                </button>
+
+            </div>
+
+            <div id="listaNotificacoes"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/menu.js"></script>
+    <script src="js/notificacoes.js"></script>
+
+</body>
+</html>

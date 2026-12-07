@@ -1,0 +1,103 @@
+
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "usuario": "admin",
+      "senha": "123",
+      "tipo": "admin"
+    },
+    {
+      "id": 2,
+      "usuario": "atendimento",
+      "senha": "123",
+      "tipo": "atendimento"
+    },
+    {
+      "id": 3,
+      "usuario": "triagem",
+      "senha": "123",
+      "tipo": "triagem"
+    },
+    {
+      "id": 4,
+      "usuario": "medico",
+      "senha": "123",
+      "tipo": "medico"
+    },
+    {
+      "id": 5,
+      "usuario": "almoxarifado",
+      "senha": "123",
+      "tipo": "almoxarifado"
+    }
+  ],
+  "pacientes": [
+    {
+      "id": 1795094852457,
+      "nome": "",
+      "cpf": "",
+      "tipo": "Convenio",
+      "status": "triagem",
+      "createdAt": "2026-11-19T13:27:32.457Z"
+    },
+    {
+      "id": 1795094926869,
+      "nome": "jao pedro rafaelo",
+      "cpf": "07720353760",
+      "tipo": "Particular",
+      "status": "triagem",
+      "createdAt": "2026-11-19T13:28:46.869Z"
+    },
+    {
+      "id": 1795605033661,
+      "nome": "maria eduarda",
+      "cpf": "08795121137",
+      "tipo": "Particular",
+      "status": "triagem",
+      "createdAt": "2026-11-25T11:10:33.661Z"
+    },
+    {
+      "id": 1795789863213,
+      "nome": "jurema",
+      "cpf": "51618541516",
+      "tipo": "Particular",
+      "status": "triagem",
+      "createdAt": "2026-11-27T14:31:03.213Z"
+    }
+  ],
+  "triagens": [
+    {
+      "id": 1795094836347,
+      "nome": "rafaela",
+      "sintoma": "coriza",
+      "temperatura": 36,
+      "alergia": "nao tem",
+      "observacao": "",
+      "risco": "verde",
+      "status": "aguardando_medico",
+      "createdAt": "2026-11-19T13:27:16.347Z"
+    },
+    {
+      "id": 1795605058165,
+      "nome": "maria eduarda",
+      "sintoma": "convulsao",
+      "temperatura": 20,
+      "alergia": "abacaxi",
+      "observacao": "n",
+      "risco": "vermelho",
+      "status": "aguardando_medico",
+      "createdAt": "2026-11-25T11:10:58.165Z"
+    }
+  ],
+  "consultas": [
+    {
+      "id": 1795605202053,
+      "paciente": "maria eduarda",
+      "diagnostico": "diarreia",
+      "medicacao": "Buscopan",
+      "obs": "n",
+      "createdAt": "2026-11-25T11:13:22.213Z"
+    }
+  ]
+}

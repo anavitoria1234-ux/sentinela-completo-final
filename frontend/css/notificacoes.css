@@ -1,0 +1,148 @@
+
+.notificacoes-container {
+    padding: 30px;
+    color: #f5eaf5;
+}
+
+.notificacoes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.notificacoes-header h1 {
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+
+.notificacoes-header p {
+    color: #b9a9ba;
+    margin: 0;
+}
+
+.notificacoes-header button {
+    background: #d83d89;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.notificacoes-resumo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.resumo-card {
+    background: #211729;
+    border: 1px solid #44304b;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.resumo-card span {
+    display: block;
+    color: #b9a9ba;
+    font-size: 13px;
+}
+
+.resumo-card strong {
+    display: block;
+    font-size: 28px;
+    margin-top: 12px;
+    color: #ed68ac;
+}
+
+.notificacoes-lista {
+    background: #211729;
+    border: 1px solid #44304b;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.notificacoes-filtros {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filtro {
+    padding: 10px 18px;
+    border: 1px solid #49354f;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.filtro.ativo {
+    background: #d83d89;
+    border-color: #d83d89;
+}
+
+.notificacao-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border-bottom: 1px solid #44304b;
+}
+
+.notificacao-item.nao-lida {
+    background: rgba(216,61,137,0.08);
+}
+
+.notificacao-icone {
+    font-size: 23px;
+}
+
+.notificacao-conteudo {
+    flex: 1;
+}
+
+.notificacao-conteudo h3 {
+    font-size: 14px;
+    margin: 0 0 7px;
+}
+
+.notificacao-conteudo p {
+    color: #b9a9ba;
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.notificacao-conteudo small {
+    color: #927e98;
+}
+
+.notificacao-item button {
+    background: #382640;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.notificacao-vazia {
+    padding: 40px;
+    text-align: center;
+    color: #b9a9ba;
+}
+
+@media (max-width: 650px) {
+    .notificacoes-resumo {
+        grid-template-columns: 1fr;
+    }
+
+    .notificacoes-container {
+        padding: 15px;
+    }
+}
